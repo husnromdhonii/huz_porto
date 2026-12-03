@@ -1,0 +1,5 @@
+---
+layout: default
+---
+<header class="detail-header"><a href="{{ '/' | relative_url }}">← Back to work</a><span>JAKARTA, INA</span></header>
+<article class="case-study">{% if page.cover %}{% assign hero = page.cover %}{% else %}{% assign hero = page.thumbnail %}{% endif %}{% if hero %}<img class="cover" src="{{ hero | relative_url }}" alt="{{ page.title }} cover">{% endif %}<div class="case-heading"><h1>{{ page.title }}</h1><span>{{ page.date | date: '%b %Y' | upcase }}</span></div><p class="case-description">{{ page.description }}</p><div class="case-body">{{ content }}</div></article><footer><a href="{{ '/' | relative_url }}">← Back to work</a></footer>

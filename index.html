@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<header class="topline"><span>⌾ &nbsp; INDONESIA</span><span>◷ &nbsp; <time id="clock">GMT+7</time></span></header>
+<section class="profile"><h1>Huz</h1><p>Product Designer</p></section>
+<section class="about"><h2>About</h2><p>I'm Huz, a product designer with a background in business and visual design. I've worked on apparel, brand websites, and apps for Apple platforms. I'm interested in how thoughtful design can make products easier for more people to use.</p></section>
+<nav class="tabs" aria-label="Portfolio sections"><button class="active" type="button" data-tab="work" aria-controls="work" aria-pressed="true">Work</button><button type="button" data-tab="background" aria-controls="background" aria-pressed="false">Background</button></nav>
+<section id="work" class="section"><h2>Selected work</h2><p class="intro">Projects are coming soon.</p>
+{% assign projects = site.projects | sort: 'date' | reverse %}{% for project in projects %}<a class="project" href="{{ project.url | relative_url }}">{% if project.thumbnail %}<img src="{{ project.thumbnail | relative_url }}" alt="">{% endif %}<div class="project-info"><div class="project-heading"><h3>{{ project.title }}</h3><span>{{ project.date | date: '%b %Y' | upcase }}</span></div><p>{{ project.description }}</p></div></a>{% endfor %}
+</section>
+<section id="background" class="section" hidden><h2>Background</h2><p class="intro">My background spans business, visual design, and product design.</p></section>
+<footer>© {{ 'now' | date: '%Y' }} Huz</footer>

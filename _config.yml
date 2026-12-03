@@ -1,0 +1,6 @@
+title: Huz — Product Designer
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+markdown: kramdown

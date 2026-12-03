@@ -1,0 +1,21 @@
+backend:
+  name: github
+  repo: husnromdhonii/huz_porto
+  branch: main
+  # Add base_url for the chosen GitHub OAuth provider before using the CMS.
+media_folder: assets/uploads
+public_folder: /huz_porto/assets/uploads
+collections:
+  - name: projects
+    label: Projects
+    folder: _projects
+    create: true
+    slug: '{{slug}}'
+    fields:
+      - { label: Layout, name: layout, widget: hidden, default: project }
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, format: YYYY-MM-DD }
+      - { label: Short description, name: description, widget: text }
+      - { label: Thumbnail, name: thumbnail, widget: image }
+      - { label: Detail cover (optional), name: cover, widget: image, required: false }
+      - { label: Project content, name: body, widget: richtext }
