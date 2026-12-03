@@ -12,3 +12,19 @@ document.querySelectorAll('[data-tab]').forEach(button => button.addEventListene
     document.getElementById(tab.dataset.tab).hidden = !selected;
   });
 }));
+
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add('revealed');
+    revealObserver.unobserve(entry.target);
+  });
+});
+document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
+document.querySelectorAll('[data-tab]').forEach(button => {
+  button.addEventListener('click', () => {
+    const panel = document.getElementById(button.dataset.tab);
+    panel.classList.add('entering');
+    panel.addEventListener('animationend', () => panel.classList.remove('entering'), { once: true });
+  });
+});

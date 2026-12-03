@@ -1,12 +1,19 @@
 ---
 layout: default
 ---
-<header class="topline"><span>⌾ &nbsp; INDONESIA</span><span>◷ &nbsp; <time id="clock">GMT+7</time></span></header>
-<section class="profile"><h1>Huz</h1><p>Product Designer</p></section>
-<section class="about"><h2>About</h2><p>I'm Huz, a product designer with a background in business and visual design. I've worked on apparel, brand websites, and apps for Apple platforms. I'm interested in how thoughtful design can make products easier for more people to use.</p></section>
+<header class="topline"><span>⌾ &nbsp; JAKARTA, INA</span><span>◷ &nbsp; <time id="clock">GMT+7</time></span></header>
+<section class="profile"><img src="{{ '/assets/husni.jpg' | relative_url }}" alt="Portrait of Huz"><h1>Huz</h1><p>Product Designer</p></section>
+<section class="about"><h2>About</h2><p>International Business Management graduate with a background in product design and marketing. I’ve worked in fast-paced teams across apparel, branding, and app development. I’m interested in product development and brand marketing, and bring experience in creative thinking and cross-functional collaboration.</p></section>
 <nav class="tabs" aria-label="Portfolio sections"><button class="active" type="button" data-tab="work" aria-controls="work" aria-pressed="true">Work</button><button type="button" data-tab="background" aria-controls="background" aria-pressed="false">Background</button></nav>
-<section id="work" class="section"><h2>Selected work</h2><p class="intro">Projects are coming soon.</p>
+<section id="work" class="section"><h2>Selected work</h2><p class="intro">A selection of projects across product and visual design.</p>
 {% assign projects = site.projects | sort: 'date' | reverse %}{% for project in projects %}<a class="project" href="{{ project.url | relative_url }}">{% if project.thumbnail %}<img src="{{ project.thumbnail | relative_url }}" alt="">{% endif %}<div class="project-info"><div class="project-heading"><h3>{{ project.title }}</h3><span>{{ project.date | date: '%b %Y' | upcase }}</span></div><p>{{ project.description }}</p></div></a>{% endfor %}
 </section>
-<section id="background" class="section" hidden><h2>Background</h2><p class="intro">My background spans business, visual design, and product design.</p></section>
+<section id="background" class="section" hidden><h2>Experience</h2>
+<article class="experience" data-reveal><h3>Design Learner</h3><div class="experience-meta"><span>Apple Developer Academy @ UC, Jakarta</span><span>FEB 26 – DEC 26</span></div><ul><li>Took on programming and product management roles.</li><li>Developed six apps and one game for iOS, watchOS, and iPadOS using Figma and Xcode. Participated in Very Disco Game Jam Asia Pacific.</li><li>Started The Unmute Club to help peers build public speaking confidence.</li></ul></article>
+<article class="experience" data-reveal><h3>Jr Designer</h3><div class="experience-meta"><span>Melon Branding Agency</span><span>NOV 25 – FEB 26</span></div><ul><li>Managed tight deadlines across client projects.</li><li>Designed social media assets, packaging artwork, vertical videos, and interactive website interfaces.</li><li>Worked with developers to bring those designs to WordPress.</li></ul></article>
+<article class="experience" data-reveal><h3>Product Designer</h3><div class="experience-meta"><span>MAP Active</span><span>NOV 24 – JUN 25</span></div><ul><li>Designed apparel for 2025–2026 collections across brands including Diadora, Airwalk, Skechers, Disney, Astec, Puma, and Reebok.</li><li>Prepared print-ready graphics and tech packs, matching printing methods to the fabric.</li><li>Worked with merchandisers and creative leads to meet brand and production requirements.</li></ul></article>
+<article class="experience" data-reveal><h3>Graphic Design Intern</h3><div class="experience-meta"><span>Future Creative Network</span><span>SEP 23 – DEC 23</span></div><ul><li>Contributed to product packaging that launched nationally in convenience stores.</li><li>Worked with copywriters and strategists on branding and campaign assets.</li></ul></article>
+<div class="subhead" data-reveal><h2>Education</h2><article class="experience"><h3>Bachelor of Business Management</h3><div class="experience-meta"><span>Universitas Islam Bandung</span><span>2020–2024</span></div><p>Received Best Thesis Writer and Presenter for research on UX and customer behavior in coffee shops. Joined student exchanges at Universitas Pendidikan Ganesha and Universiti Kuala Lumpur.</p></article></div>
+<div class="subhead" data-reveal><h2>Skills / Stack</h2><ul class="stack"><li>Figma</li><li>Framer</li><li>Xcode</li><li>Antigravity IDE</li><li>Apple HIG</li><li>WCAG 2.2</li></ul></div>
+<div class="subhead" data-reveal><h2>Languages</h2><div class="entry"><h3>Bahasa Indonesia</h3><span>Native</span></div><div class="entry"><h3>English</h3><span>Fluent</span></div></div></section>
 <footer>© {{ 'now' | date: '%Y' }} Huz</footer>
